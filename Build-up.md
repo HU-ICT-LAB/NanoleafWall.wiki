@@ -1,4 +1,4 @@
-# This only matters for the physical project self on the HU
+### This only matters for the physical project self on the HU
 To make sure that the maintaince went smoothly, we want to tell you how we build the nanoleafwall.
 
 The wall is made out of different layer, to be precise:
