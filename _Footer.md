@@ -1,2 +1,2 @@
 This repository is provided by the Leafgreen group.
-Leafgreen: Thijmen Bos, Sybren Hijmans, Oussama amazaine, Nand Homan
+Leafgreen: Thijmen Bos, Sybren Hijmans, Oussama amazaine, [Nand Homan](nandhoman.nl)
