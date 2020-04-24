@@ -5,3 +5,4 @@ Additions to api Description are as following:
 
 * All issues have to be alerted in github issues. You may ask [Nand](Nand) in a chat the look at it. Issues can also be used to ask new features. The developer will look at the opportunities and time.
 
+* Time in animData (as response aswell as request) is not a working function. I have decided to keep this variabel alive to make the mocking so real as posible. I put the feature on the schedule for later.
